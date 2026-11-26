@@ -1,0 +1,61 @@
+/* PGB Signer visual identity. Original layout dimensions and theme switch retained. */
+body { margin: 0; overflow-x: hidden; text-align: center; color: var(--textColor); background: var(--bodyColor); }
+div#root { box-sizing: border-box; height: calc(100vh - 2px); margin: 0 auto; max-width: 100%; padding: 0; text-align: left; width: 560px; }
+:root {
+  --borderRadius: 4px; --boxLineHeight: 1rem; --boxMargin: 0.75rem 0;
+  --boxPadding: 0 0.25rem; --fontFamily: Nunito, sans-serif; --fontSize: 16px;
+  --inputLabelFontSize: 10px; --labelFontSize: 13px; --labelLineHeight: 18px; --lineHeight: 26px;
+  --accountDotsIconColor: #AAB4C5; --buttonBackground: #268DD8;
+  --buttonBackgroundHover: #49AEF4; --buttonTextColor: #010719;
+  --buttonBackgroundDangerHover: #BA3145; --connectedDotColor: #45CFA4;
+  --errorColor: #FF6B7A; --iconWarningColor: #CE9239; --warning-color: #CE9239;
+  --primaryColor: #268DD8; --bannerBackground: #0D3369; --bannerTextColor: #E0EEF6;
+  --dangerButtonTextColor: #FFFFFF; --brandBadgeTextColor: #010719; --identiconBackground: #F4F5F8;
+  --disabledOverlay: rgba(15,23,36,0.55); --busyBackground: rgba(38,141,216,0.15);
+  --successColor: #45CFA4; --selectionBackground: #0D3369;
+}
+:root, [data-theme="dark"] {
+  color-scheme: dark;
+  --addAccountImageBackground: #010719; --backButtonBackground: #0D2748;
+  --backButtonBackgroundHover: #164174; --backButtonTextColor: #E0EEF6;
+  --background: #040C20; --bodyColor: #010719; --boxBackground: #08162D;
+  --boxBorderColor: #263B55; --boxShadow: rgba(0,0,0,0.65);
+  --buttonBackgroundDanger: #9B263A; --errorBorderColor: #DA667A;
+  --highlightedAreaBackground: #0A2142; --iconDangerColor: #FF6B7A;
+  --iconNeutralColor: #B7CCDC; --inputBackground: #030C20;
+  --inputBorderColor: #48617B; --labelColor: #B7CCDC; --parentLabelColor: #AFC7DB;
+  --popupBackground: #081A35; --readonlyInputBackground: #08162D;
+  --subTextColor: #C0D1E0; --textColor: #E0EEF6; --textColorDanger: #FF98A5;
+  --strengthInactive: #273D57;
+}
+/* Existing light preference remains available as an accessible silver variant. */
+[data-theme="light"] {
+  color-scheme: light;
+  --addAccountImageBackground: #E8EDF4; --backButtonBackground: #DAE1ED;
+  --backButtonBackgroundHover: #C6D0DF; --backButtonTextColor: #162238;
+  --background: #EDF1F7; --bodyColor: #E2E8F1; --boxBackground: #F8FAFD;
+  --boxBorderColor: #8A98AF; --boxShadow: rgba(15,23,42,0.2);
+  --buttonBackground: #268DD8; --buttonBackgroundHover: #49AEF4; --buttonTextColor: #010719;
+  --primaryColor: #26344B; --buttonBackgroundDanger: #AA2941; --errorColor: #AA2941;
+  --errorBorderColor: #AA2941; --highlightedAreaBackground: #E0E6F0;
+  --iconDangerColor: #AA2941; --iconNeutralColor: #46556F;
+  --iconWarningColor: #986100; --warning-color: #986100;
+  --inputBackground: #FFFFFF; --inputBorderColor: #7A8AA4; --labelColor: #35445D;
+  --parentLabelColor: #455878; --popupBackground: #F8FAFD; --readonlyInputBackground: #E8EDF5;
+  --subTextColor: #35445D; --textColor: #162238; --textColorDanger: #AA2941;
+  --connectedDotColor: #14663E; --successColor: #14663E; --strengthInactive: #A3AFC2;
+  --selectionBackground: #CCD7E8; --disabledOverlay: rgba(215,222,234,0.55);
+}
+::selection { background: var(--selectionBackground); color: var(--textColor); }
+:focus-visible { outline: 2px solid var(--primaryColor); outline-offset: 3px; }
+button { transition: background-color 140ms ease, color 140ms ease, box-shadow 140ms ease; }
+button:disabled { cursor: not-allowed; }
+input, select, textarea { accent-color: var(--primaryColor); }
+* { scrollbar-color: var(--inputBorderColor) var(--bodyColor); scrollbar-width: thin; }
+*::-webkit-scrollbar { width: 6px; height: 6px; }
+*::-webkit-scrollbar-track { background: var(--bodyColor); }
+*::-webkit-scrollbar-thumb { background: var(--inputBorderColor); border-radius: 4px; }
+*::-webkit-scrollbar-thumb:hover { background: var(--iconNeutralColor); }
+a { color: var(--primaryColor); }
+
+@media (prefers-reduced-motion: reduce) { button { transition: none; } }

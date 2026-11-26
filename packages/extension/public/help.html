@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PGB Signer — Help / راهنما</title><link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="information.css"></head><body>
+<main><header><img src="images/icon-128.png" width="64" height="64" alt="PGB Signer"><div><h1>PGB Signer</h1><p>Help / راهنما</p></div></header><nav><a href="about.html">About / اطلاعات</a><a href="help.html">Help / راهنما</a><a href="privacy.html">Privacy / حریم خصوصی</a></nav><article><h1>استفاده از PGB Signer</h1>
+<p>PGB Signer حساب‌ها و درخواست امضای تست‌نت Persian Gulf Blockchain را مدیریت می‌کند. موجودی، اتصال RPC و ارسال تراکنش بر عهده برنامه وب متصل است.</p>
+<h2>نصب</h2>
+<p>ZIP تأییدشده Chrome را دانلود و در پوشه‌ای ثابت استخراج کنید. در chrome://extensions حالت Developer mode را فعال کنید و با Load unpacked پوشه دارای manifest.json را انتخاب کنید.</p>
+<p>برای به‌روزرسانی نصب unpacked موجود، همان پوشه و شناسه افزونه را نگه دارید. پیش از تغییر پروفایل، پوشه یا روش نصب پشتیبان امن داشته باشید. نصب قبلی را قبل از تأیید دسترسی به حساب حذف نکنید.</p>
+<h2>ساخت و بازیابی حساب</h2>
+<p dir="rtl">از منوی افزودن حساب، ساخت حساب، ورود عبارت بازیابی یا بازیابی JSON رمزگذاری‌شده را انتخاب کنید. عبارت بازیابی را آفلاین نگه دارید و در تصویر منتشر نکنید. رمز حساب کلید محلی را رمزگذاری می‌کند؛ حفاظت از عبارت جداست. PGB انتخاب اولیه شبکه است و شبکه‌های دیگر و Any chain باقی‌اند.</p>
+<h2>اتصال سایت</h2>
+<p><a href="https://explorer.persiangulfchain.com" rel="noreferrer" target="_blank">اکسپلورر PGB</a> را باز کنید و تست‌نت را با wss://rpc.persiangulfchain.com انتخاب کنید. مبدأ درخواست را بررسی و فقط حساب‌های موردنظر را مجاز کنید. درخواست ناشناس را رد کنید. از Settings → Manage Website Access مجوزها را بررسی یا لغو کنید.</p>
+<h2>امضای تراکنش</h2>
+<p dir="rtl">در درخواست امضا شبکه، عملیات، گیرنده، مبلغ و هشدارها را بررسی کنید. در صورت نیاز رمز حساب را وارد و سپس تأیید یا لغو کنید. امضا به‌تنهایی به معنی ارسال تراکنش نیست؛ سایت آن را به شبکه می‌فرستد.</p>
+<p>با خاموش بودن یادآوری رمز، handler اصلی پس از امضا کلید را دوباره قفل می‌کند. یادآوری رمز آن را موقتاً در حافظه در دسترس نگه می‌دارد. بستن popup قفل سراسری نیست.</p>
+<h2>مشخصات تست‌نت</h2>
+<p dir="rtl">توکن PGC، اعشار ۱۸ و SS58 برابر ۴۲ است. برای تست حساب آزمایشی جدا داشته باشید.</p>
+<h2>اگر خطایی رخ داد</h2>
+<p>نسخه Chrome و افزونه، مبدأ درخواست و مراحل خطا را ثبت کنید. بخش Errors/Service worker افزونه در chrome://extensions و Console سایت را بررسی کنید. اطلاعات حساس را از لاگ حذف کنید و رمز، عبارت، کلید یا پشتیبان حساب را برای پشتیبانی نفرستید.</p>
+<p dir="rtl">حریم خصوصی و اطلاعات مجوز را از صفحات Privacy و About بخوانید. حفاظت ضد فیشینگ و مسیر مجوز DApp اصلی حفظ شده‌اند.</p>
+<h2>معرفی و رفع خطای کلید</h2>
+<p>در نخستین اجرای محتوای جدید، Welcome و Security &amp; Privacy نمایش داده می‌شوند؛ زبان فارسی/English را همان‌جا انتخاب کنید. فارسی RTL و انگلیسی LTR است؛ پس از اتمام، اطلاعیه‌ها دوباره نمایش داده نمی‌شوند.</p>
+<p>برای خطای PGB_KEYPAIR_UNAVAILABLE، نصب و حساب قبلی را حذف نکنید. پس از تهیه پشتیبان امن، یک بار افزونه را در همان مسیر reload و درخواست را دوباره از سایت ثبت کنید. اگر ادامه داشت، از Inspect service worker فقط کدهای PGB_KEYRING_READY، PGB_STORAGE_READ_FAILED، PGB_KEY_RECORD_INVALID و PGB_KEYPAIR_UNAVAILABLE و مرحله آن‌ها را بفرستید. هرگز عبارت، رمز، کلید، JSON حساب یا dump Storage را ارسال نکنید. خطای Storage با reset خودکار رفع نمی‌شود؛ داده دست‌نخورده باقی می‌ماند.</p></article></main></body></html>
